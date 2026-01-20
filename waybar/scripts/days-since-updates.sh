@@ -27,8 +27,8 @@ else
 fi
 
 # Waybar JSON output
-jq -n \
+jq -n --unbuffered --compact-output\
     --arg text "$text" \
-    --arg tooltip "Last upgrade: ${last_upgrade:-unknown}" \
-    --arg class "$class" \
-    '{ "text": $text, "tooltip": $tooltip, "class": $class }'
+    --arg tooltip "Last upgrade: ${last_upgrade:-unknown}"\
+    --arg class "$class"\
+    '{"text": $text, "tooltip": $tooltip, "class": $class}'
