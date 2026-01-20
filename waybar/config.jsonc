@@ -61,8 +61,8 @@
     "max-length": 12,
     "exec": "/home/moozek/.config/waybar/scripts/days-since-updates.sh",
     "interval": 1800, // update every 30 min — enough for this
-    "on-click": "kitty -- paclog -u", // optional: open pacman log on click
-    // "on-click-right": "yay -Syu",    // optional: start update (careful!)
+    "on-click": "kitty -T waybar-stuff yay -Syu", // optional: open pacman log on click
+    // "on-click-right": "",    // optional: start update (careful!)
   },
   "network": {
     "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],

@@ -79,3 +79,7 @@ tooltip {
 #custom-screenrecording-indicator.active {
     color: #a55555;
 }
+
+#custom-uptime {
+    margin-left: 8.75px;
+}
